@@ -1,5 +1,6 @@
 // Loads categories, rate tables, pages and posts. Safe to re-run: records are matched by slug.
 // Run: NODE_ENV=production pnpm payload run scripts/seed.ts   (remote D1 and R2)
+// SEED_SLUGS=a,b writes only those posts and skips rates and pages.
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -124,12 +125,13 @@ for (const { slug, title } of CATEGORIES) {
   categoryIds[slug] = (await upsert('categories', { slug: { equals: slug } }, { slug, title })).id
 }
 
-for (const tariff of tariffs) {
+const onlySlugs = process.env.SEED_SLUGS ? process.env.SEED_SLUGS.split(',') : null
+for (const tariff of onlySlugs ? [] : tariffs) {
   await upsert('tariffs', { slug: { equals: tariff.slug } }, { ...tariff, verifiedAt: VERIFIED })
 }
 console.log('tariffs', tariffs.length)
 
-for (const page of pages) {
+for (const page of onlySlugs ? [] : pages) {
   const { body, ...rest } = page
   await upsert('pages', { slug: { equals: page.slug } }, { ...rest, content: toLexical(body, media) })
 }
@@ -146,6 +148,8 @@ const posts: PostSeed[] = fs
 
 const postIds: Record<string, number> = {}
 for (const [index, post] of posts.entries()) {
+  if (onlySlugs && !onlySlugs.includes(post.slug)) continue
+  if (process.env.SEED_RELATED_ONLY) continue
   const ogFile = path.join(OG_DIR, `${post.slug}.png`)
   const ogImage = fs.existsSync(ogFile) ? await uploadOnce(ogFile, `${post.title} 공유 썸네일`) : undefined
   const saved = await upsert(
@@ -172,6 +176,12 @@ for (const [index, post] of posts.entries()) {
   postIds[post.slug] = saved.id
 }
 for (const post of posts) {
+  if (onlySlugs && !onlySlugs.includes(post.slug)) continue
+  for (const slug of [post.slug, ...post.related]) {
+    if (postIds[slug]) continue
+    const { docs } = await payload.find({ collection: 'posts', where: { slug: { equals: slug } }, limit: 1, depth: 0, draft: true })
+    if (docs[0]) postIds[slug] = docs[0].id as number
+  }
   await payload.update({
     collection: 'posts',
     id: postIds[post.slug],

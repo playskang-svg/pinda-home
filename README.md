@@ -50,3 +50,7 @@ Saju moved to `saju.pinda.kr` (`C:\Window_DEV\PindaAI`). `worker.ts` redirects i
 ## robots.txt
 
 The zone route `pinda.kr/robots.txt` goes to the Worker `pinda-naver-verify`, which allows everything. `public/robots.txt` is not what crawlers see.
+
+## Seeding a few posts
+
+Running the whole seed against remote D1 takes a long time. SEED_SLUGS=a,b NODE_ENV=production pnpm payload run scripts/seed.ts writes only those posts and skips rates and pages. Add SEED_RELATED_ONLY=1 to rewrite only their related links. A post whose JSON has erifiedAt is dated by it; for many related-link changes, writing posts_rels with wrangler d1 execute --file is faster. Deploy again afterward so the stored pages refresh.
