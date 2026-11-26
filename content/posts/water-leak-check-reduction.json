@@ -6,7 +6,7 @@
   "summary": "서울은 1㎥에 1,230원이라 누수 15㎥만 새도 18,450원이 더 나옵니다. 누수 확인법과 상수도·물이용부담금 50%, 하수도 100% 감면 신청 방법을 정리했습니다.",
   "category": "water",
   "hero": "shower",
-  "related": ["seoul-water-bill-explained", "apartment-water-bill", "water-rates-by-city"],
+  "related": ["seoul-water-bill-explained", "apartment-water-bill", "water-meter-freeze-winter"],
   "sources": [
     { "label": "서울아리수본부 요금 감면", "url": "https://i121.seoul.go.kr/cyber/front/cgcalc/NR_chargeReduceInfo.do?_m=m1_6" },
     { "label": "서울아리수본부 요금표", "url": "https://i121.seoul.go.kr/cyber/front/cgcalc/NR_chargeTypeTariffInfo.do?_m=m5_5" },

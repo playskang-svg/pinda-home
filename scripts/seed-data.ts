@@ -20,6 +20,7 @@ export type PostSeed = {
   category: string
   hero: string
   related: string[]
+  verifiedAt?: string
   sources: { label: string; url: string }[]
   body: Block[]
 }

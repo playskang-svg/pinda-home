@@ -6,7 +6,7 @@
   "summary": "소비전력 1,000W 히터를 하루 2시간 쓰면 월 60kWh입니다. 겨울에 평소 350kWh를 쓰는 집이면 한 달 22,930원이 늘고, 400kWh를 넘기는 순간 증가폭이 커집니다.",
   "category": "savings",
   "hero": "blanket",
-  "related": ["standby-power-check", "winter-heating-checklist", "electricity-bill-explained"],
+  "related": ["standby-power-check", "winter-heating-checklist", "gas-range-vs-induction-cost"],
   "sources": [
     { "label": "한국전력 한전ON 전기요금 구조", "url": "https://online.kepco.co.kr/PRM004D00" },
     { "label": "한국전력 한전ON 주택용 요금표", "url": "https://online.kepco.co.kr/PRM005D00" },

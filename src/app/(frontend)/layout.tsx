@@ -12,7 +12,23 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: SITE_TITLE, template: `%s | ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
+  keywords: [
+    '살림핀다',
+    '전기요금 계산기',
+    '도시가스요금 계산기',
+    '수도요금 계산기',
+    '공과금 계산',
+    '전기세 누진세 계산',
+    '가스비 절약',
+    '수도요금 감면',
+    '다자녀 전기요금 할인',
+    '출산가구 감면제도',
+    '생활요금 계산기',
+    '한전 요금표',
+  ],
   applicationName: SITE_NAME,
+  authors: [{ name: '살림핀다' }],
+  other: { 'google-adsense-account': ADSENSE_CLIENT },
   robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
   // Prices must not turn into phone links on mobile browsers.
   formatDetection: { telephone: false },
@@ -47,6 +63,36 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <link
           rel="stylesheet"
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@graph': [
+                {
+                  '@type': 'WebSite',
+                  '@id': 'https://pinda.kr/#website',
+                  url: 'https://pinda.kr',
+                  name: '살림핀다',
+                  description: '전기·도시가스·수도 공식 요금 계산기 및 공과금 감면제도 안내',
+                  inLanguage: 'ko-KR',
+                },
+                {
+                  '@type': 'WebApplication',
+                  name: '살림핀다 생활요금 계산기',
+                  url: 'https://pinda.kr',
+                  applicationCategory: 'UtilityApplication',
+                  operatingSystem: 'All',
+                  offers: {
+                    '@type': 'Offer',
+                    price: '0',
+                    priceCurrency: 'KRW',
+                  },
+                },
+              ],
+            }),
+          }}
         />
         <script
           async

@@ -6,7 +6,7 @@
   "summary": "도시가스 사회적 배려 경감은 동절기 월 최대 148,000원입니다. 현행 고시는 2026년 11월 30일까지라 12월 새 고시를 확인해야 합니다. 대상별 한도와 신청법을 정리했습니다.",
   "category": "support",
   "hero": "heating",
-  "related": ["energy-voucher-2026", "gas-cashback-guide", "city-gas-bill-explained"],
+  "related": ["energy-voucher-2026", "gas-cashback-guide", "energy-support-how-to-apply"],
   "sources": [
     { "label": "대성에너지, 도시가스 요금 경감 안내(고시 제2025-024호)", "url": "https://cyber.daesungenergy.com/charge/discountguide" },
     { "label": "산업통상부, 2025-26 동절기 도시가스 경감 보도자료", "url": "https://www.motir.go.kr/kor/article/ATCL8764a1224/155119000/view" },

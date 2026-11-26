@@ -6,7 +6,7 @@
   "summary": "정부 안내는 플러그 뽑기로 월 778원 절감입니다. 대기전력 합계 20W 가구를 직접 계산하면 월 14kWh로 평소 사용량에 따라 약 2,100원에서 3,600원입니다.",
   "category": "savings",
   "hero": "multitap",
-  "related": ["appliance-monthly-electricity-table", "efficiency-label-guide", "electricity-bill-explained"],
+  "related": ["appliance-monthly-electricity-table", "efficiency-label-guide", "dryer-washer-electricity-cost"],
   "sources": [
     { "label": "정책브리핑 기후에너지환경부 겨울철 에너지 절약 안내", "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148956664" },
     { "label": "한국에너지공단 대기전력저감프로그램", "url": "https://eep.energy.or.kr/business_introduction/standby_summary.aspx" },

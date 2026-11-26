@@ -6,7 +6,7 @@
   "summary": "2017년 하반기 기준 830L 냉장고 1등급과 5등급은 연 218.6kWh 차이입니다. 라벨 읽는 법과 요금으로 바꾼 값, 복지할인 가구가 받는 한전 고효율 가전 구매 지원 조건을 정리했습니다.",
   "category": "savings",
   "hero": "label",
-  "related": ["appliance-monthly-electricity-table", "standby-power-check", "electricity-welfare-discount"],
+  "related": ["appliance-monthly-electricity-table", "standby-power-check", "refrigerator-ambient-temperature-cost"],
   "sources": [
     { "label": "한국에너지공단 효율관리 에너지소비효율등급제도", "url": "https://eep.energy.or.kr/business_introduction/effi_summary.aspx" },
     { "label": "한국에너지공단 효율등급 제품 조회", "url": "https://eep.energy.or.kr/certification/certi_intro.aspx" },

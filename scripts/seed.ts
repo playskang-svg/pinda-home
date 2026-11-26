@@ -160,9 +160,12 @@ for (const [index, post] of posts.entries()) {
       ogImage,
       content: toLexical(post.body, media),
       sources: post.sources,
-      verifiedAt: VERIFIED,
+      // A post with its own verifiedAt is dated by that day; the rest keep the original launch date.
+      verifiedAt: post.verifiedAt ?? VERIFIED,
       // Spaced by a minute so the newest-first list keeps the planned order.
-      publishedAt: new Date(Date.parse(VERIFIED) - index * 60_000).toISOString(),
+      publishedAt: post.verifiedAt
+        ? new Date(Date.parse(post.verifiedAt) - (100 - post.order) * 60_000).toISOString()
+        : new Date(Date.parse(VERIFIED) - index * 60_000).toISOString(),
       _status: 'published',
     },
   )

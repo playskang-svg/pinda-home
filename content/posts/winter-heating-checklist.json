@@ -6,7 +6,7 @@
   "summary": "난방온도를 1도 낮추면 에너지가 7% 준다는 공식 수치로 계산하면 서울 4,000MJ 기준 100,492원이 19도에서 93,554원이 됩니다. 21도면 115,360원 이상입니다. 공식 수치가 큰 순서로 정리했습니다.",
   "category": "gas-heating",
   "hero": "window",
-  "related": ["boiler-settings-guide", "hot-water-saving", "city-gas-bill-explained"],
+  "related": ["boiler-settings-guide", "hot-water-saving", "water-meter-freeze-winter"],
   "sources": [
     { "label": "대한민국 정책브리핑 기후에너지환경부 12가지 국민행동", "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148961542" },
     { "label": "대한민국 정책브리핑 겨울철 에너지 절약 실천 안내", "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148956664" },

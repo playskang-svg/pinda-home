@@ -6,7 +6,7 @@
   "summary": "한전 체험관 예시로 TV는 월 27kWh, 에어컨은 270kWh입니다. 평소 사용량별로 늘어나는 요금을 표로 계산했고, 내 제품의 W와 시간을 넣는 방법도 적었습니다.",
   "category": "savings",
   "hero": "appliance",
-  "related": ["standby-power-check", "aircon-electricity-cost", "efficiency-label-guide"],
+  "related": ["standby-power-check", "aircon-electricity-cost", "kitchen-appliance-electricity"],
   "sources": [
     { "label": "한국전력 전기요금 체험관 거실 가전", "url": "https://home.kepco.co.kr/kepco/front/html/KO/G/A/KOGAHP00502.html" },
     { "label": "한국전력 전기요금 체험관 사용제품 요금계산", "url": "https://home.kepco.co.kr/kepco/front/html/CY/J/F/CYJFPP001_01.html" },

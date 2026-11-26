@@ -6,7 +6,7 @@
   "summary": "전기요금 복지할인은 대상에 따라 월 8,000원에서 20,000원 한도이거나 30%입니다. 350kWh 예시로 실제 청구액 변화와 중복 규칙, 신청처를 정리했습니다.",
   "category": "support",
   "hero": "support",
-  "related": ["large-family-discount", "energy-cashback-guide", "electricity-bill-explained"],
+  "related": ["large-family-discount", "energy-cashback-guide", "energy-discount-by-group"],
   "sources": [
     { "label": "한전ON, 복지할인 안내", "url": "https://online.kepco.co.kr/MIM021D00" },
     { "label": "한전ON, 요금제도 복지할인·대가족 탭", "url": "https://online.kepco.co.kr/PRM097D00" },

@@ -6,7 +6,7 @@
   "summary": "이사하면 전기 요금표는 그대로지만 도시가스와 수도요금은 지역에 따라 달라집니다. 복지할인, 바우처, 캐시백이 이사 때 어떻게 되는지와 가스 경감 확인 순서를 정리했습니다.",
   "category": "savings",
   "hero": "moving",
-  "related": ["electricity-welfare-discount", "city-gas-social-discount", "energy-voucher-2026"],
+  "related": ["electricity-welfare-discount", "city-gas-social-discount", "city-gas-payment-moving-guide"],
   "sources": [
     { "label": "한전ON, 복지할인 안내", "url": "https://online.kepco.co.kr/MIM021D00" },
     { "label": "한국전력 전기공급약관 시행세칙, 감액 기준", "url": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00208.jsp" },

@@ -6,7 +6,7 @@
   "summary": "저압 주택용으로 기타 계절에 350kWh를 쓰면 청구요금은 70,640원입니다. 기본요금부터 기금까지 여섯 단계를 직접 계산하고, 고지서와 어긋나는 이유도 짚습니다.",
   "category": "electricity",
   "hero": "meter",
-  "related": ["progressive-tier-boundary", "fuel-climate-charges", "electricity-cost-by-usage"],
+  "related": ["progressive-tier-boundary", "fuel-climate-charges", "electricity-due-date-autopay"],
   "sources": [
     { "label": "한전ON 전기요금계산기 (청구액 계산방법)", "url": "https://online.kepco.co.kr/PRM033D00" },
     { "label": "한전ON 전기요금 구조", "url": "https://online.kepco.co.kr/PRM004D00" },

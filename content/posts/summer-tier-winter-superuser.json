@@ -6,7 +6,7 @@
   "summary": "7~8월에는 구간이 300kWh와 450kWh로 넓어져 300kWh가 11,440원 싸지고, 7~8월과 12~2월에 월 1,000kWh를 넘기면 초과분에 736.2원이 붙습니다.",
   "category": "electricity",
   "hero": "family",
-  "related": ["progressive-tier-boundary", "aircon-electricity-cost", "electricity-low-vs-high-voltage"],
+  "related": ["progressive-tier-boundary", "aircon-electricity-cost", "refrigerator-ambient-temperature-cost"],
   "sources": [
     { "label": "한전ON 전기요금표", "url": "https://online.kepco.co.kr/PRM005D00" },
     { "label": "한국전력 전기공급약관 별표1 (요금표)", "url": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00401.jsp" },

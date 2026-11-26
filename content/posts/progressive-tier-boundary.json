@@ -6,7 +6,7 @@
   "summary": "저압 주택용은 400kWh에서 401kWh로 1kWh만 더 써도 청구요금이 6,780원 오릅니다. 200kWh와 400kWh 경계의 증가액을 기본요금 차이까지 계산해 보여 줍니다.",
   "category": "electricity",
   "hero": "hero",
-  "related": ["electricity-cost-by-usage", "summer-tier-winter-superuser", "electricity-bill-explained"],
+  "related": ["electricity-cost-by-usage", "summer-tier-winter-superuser", "electricity-bill-spike-causes"],
   "sources": [
     { "label": "한전ON 전기요금표", "url": "https://online.kepco.co.kr/PRM005D00" },
     { "label": "한전ON 전기요금 구조", "url": "https://online.kepco.co.kr/PRM004D00" },

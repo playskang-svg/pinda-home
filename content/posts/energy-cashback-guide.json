@@ -6,7 +6,7 @@
   "summary": "주택용 에너지캐시백은 직전 2년 평균보다 전기를 3% 이상 줄이면 kWh당 30~100원을, 2026년 7~12월 검침분은 1% 이상 줄이면 30~120원을 돌려줍니다. 계산과 신청법을 정리했습니다.",
   "category": "support",
   "hero": "fridge",
-  "related": ["electricity-welfare-discount", "efficiency-label-guide", "moving-utility-checklist"],
+  "related": ["electricity-welfare-discount", "efficiency-label-guide", "energy-support-calendar-dec-2026"],
   "sources": [
     { "label": "주택용 에너지캐시백, 제도 안내", "url": "https://en-ter.co.kr/ec/apply/info/info.do" },
     { "label": "주택용 에너지캐시백, 메인 공지", "url": "https://en-ter.co.kr/ec/main/main.do" },

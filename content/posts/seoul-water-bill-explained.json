@@ -6,7 +6,7 @@
   "summary": "서울 수도요금은 상수도 580원, 하수도 480원, 물이용부담금 170원을 ㎥당 더하고 기본요금을 붙입니다. 15mm 계량기로 20㎥를 쓰면 한 달 25,680원입니다.",
   "category": "water",
   "hero": "water",
-  "related": ["apartment-water-bill", "water-leak-check-reduction", "water-rates-by-city"],
+  "related": ["apartment-water-bill", "water-leak-check-reduction", "seoul-water-discount-eligibility"],
   "sources": [
     { "label": "서울아리수본부 요금표", "url": "https://i121.seoul.go.kr/cyber/front/cgcalc/NR_chargeTypeTariffInfo.do?_m=m5_5" },
     { "label": "서울아리수본부 요금계산", "url": "https://i121.seoul.go.kr/cyber/front/cgcalc/NR_cgCalcHomePurpose.do?_m=m1_3_1" },

@@ -6,7 +6,7 @@
   "summary": "2026년 에너지바우처는 1인 295,200원부터 4인 이상 701,300원까지이고, 신청은 12월 31일에 끝납니다. 대상 조건과 신청처, 요금 차감 방법을 정리했습니다.",
   "category": "support",
   "hero": "senior",
-  "related": ["electricity-welfare-discount", "city-gas-social-discount", "moving-utility-checklist"],
+  "related": ["electricity-welfare-discount", "city-gas-social-discount", "energy-support-how-to-apply"],
   "sources": [
     { "label": "에너지바우처 누리집, 지원 대상·금액·기간", "url": "https://www.energyv.or.kr/info/support_info.do" },
     { "label": "에너지바우처 누리집, 신청 안내", "url": "https://www.energyv.or.kr/info/apl_info.do" },

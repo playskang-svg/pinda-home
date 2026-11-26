@@ -6,7 +6,7 @@
   "summary": "도시가스 요금은 ㎥가 아니라 열량(MJ)으로 계산합니다. 서울 3,000MJ 사용 시 약 75,713원이 나오는 과정을 한 줄씩 풀고, ㎥가 MJ로 바뀔 때 생기는 차이를 보여 드립니다.",
   "category": "gas-heating",
   "hero": "gas",
-  "related": ["city-gas-rate-by-region", "boiler-settings-guide", "winter-heating-checklist"],
+  "related": ["city-gas-rate-by-region", "boiler-settings-guide", "winter-gas-bill-spike-causes"],
   "sources": [
     { "label": "대성에너지 도시가스 요금계산방법", "url": "https://cyber.daesungenergy.com/charge/pricecalcguide" },
     { "label": "대성에너지 도시가스 요금안내", "url": "https://cyber.daesungenergy.com/charge/gaspriceguide" },
