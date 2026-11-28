@@ -49,7 +49,7 @@ for (const post of posts) {
       if (sentences(text) > 3) add(`4문장 이상: ${text.slice(0, 30)}`)
       if (Array.isArray(block.p)) links += block.p.filter((part) => typeof part !== 'string').length
       for (const part of Array.isArray(block.p) ? block.p : []) {
-        if (typeof part !== 'string' && !/^\/(tools|rates|posts)/.test(part.url)) add(`링크 ${part.url}`)
+        if (typeof part !== 'string' && !/^(\/(tools|rates|posts)|https:\/\/form\.pinda\.kr)/.test(part.url)) add(`링크 ${part.url}`)
         if (typeof part !== 'string' && part.url.startsWith('/posts/') && !slugs.has(part.url.slice(7)) && !only.length) add(`링크 대상 없음 ${part.url}`)
       }
     } else if ('ul' in block || 'ol' in block) {

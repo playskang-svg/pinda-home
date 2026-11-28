@@ -184,6 +184,7 @@ export const navigation = {
     { label: '수도요금', url: '/water' },
     { label: '지원·감면', url: '/support' },
     { label: '절약 가이드', url: '/savings' },
+    { label: '무료 서식', url: 'https://form.pinda.kr' },
   ],
   footer: [
     { label: '소개', url: '/about' },
@@ -192,5 +193,6 @@ export const navigation = {
     { label: '개인정보처리방침', url: '/privacy' },
     { label: '이용약관', url: '/terms' },
     { label: '전체 글', url: '/posts' },
+    { label: '무료 서식(프리라이프폼)', url: 'https://form.pinda.kr' },
   ],
 }
