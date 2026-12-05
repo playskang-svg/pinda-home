@@ -34,6 +34,7 @@ Saju moved to `saju.pinda.kr` (`C:\Window_DEV\PindaAI`). `worker.ts` redirects i
 - Posts are `content/posts/*.json`, checked by `node scripts/check-posts.mjs`.
 - Rates are `scripts/tariffs.ts`; the calculators read them from D1, and `src/lib/calc.test.ts` holds the official examples. `/admin` edits are overwritten by the next seed run.
 - `NODE_ENV=production pnpm payload run scripts/seed.ts` loads everything and matches records by slug. Remote D1 sometimes drops the connection late in the run; re-run it.
+- Charts: `node scripts/charts-spec.mjs` picks one table column per post (hand-set list in that file) into `og/charts.json`; the PNGs in `content/charts` were drawn from it in a browser; `node scripts/charts-apply.mjs` puts each chart after its table. The seed uploads them as media.
 - `pnpm exec tsx scripts/og.mjs` renders share thumbnails with the snsogg skill into `og/`.
 
 ## Dates to recheck

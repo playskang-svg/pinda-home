@@ -147,6 +147,16 @@ const posts: PostSeed[] = fs
   .sort((a, b) => a.order - b.order)
 
 const postIds: Record<string, number> = {}
+// Charts drawn from each post's own table (scripts/charts-*.mjs), stored in content/charts.
+const CHART_DIR = path.resolve('content/charts')
+for (const post of posts) {
+  for (const block of post.body) {
+    if ('img' in block && block.img.startsWith('chart-') && !media[block.img]) {
+      media[block.img] = await uploadOnce(path.join(CHART_DIR, `${block.img}.png`), block.alt ?? block.caption)
+    }
+  }
+}
+
 for (const [index, post] of posts.entries()) {
   if (onlySlugs && !onlySlugs.includes(post.slug)) continue
   if (process.env.SEED_RELATED_ONLY) continue

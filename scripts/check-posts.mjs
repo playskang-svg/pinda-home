@@ -59,7 +59,9 @@ for (const post of posts) {
     } else if ('img' in block) {
       images += 1
       if (block.img === post.hero) add('본문 사진이 hero와 같음')
-      if (!existsSync(path.join(root, 'public/photos', `${block.img}.webp`))) add(`사진 ${block.img}`)
+      const chart = block.img.startsWith('chart-')
+      if (chart && !block.alt) add(`차트 alt 없음 ${block.img}`)
+      if (!existsSync(chart ? path.join(root, 'content/charts', `${block.img}.png`) : path.join(root, 'public/photos', `${block.img}.webp`))) add(`사진 ${block.img}`)
       if (!block.caption.startsWith('▲')) add('캡션 ▲ 없음')
     } else if ('table' in block) {
       tables += 1

@@ -8,7 +8,7 @@ export type Block =
   | { p: Text[] | string }
   | { ul: string[] }
   | { ol: string[] }
-  | { img: string; caption: string }
+  | { img: string; caption: string; alt?: string }
   | { table: { head: string[]; rows: string[][] } }
 
 export type PostSeed = {
