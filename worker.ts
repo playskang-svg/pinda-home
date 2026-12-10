@@ -34,6 +34,11 @@ const worker = {
     if (url.hostname === 'www.pinda.kr' || url.protocol === 'http:') {
       return Response.redirect(`https://pinda.kr${url.pathname}${url.search}`, 301)
     }
+    // Naver Search Advisor has /rss registered; serve the feed there too instead of a redirect it may not follow.
+    if (url.pathname === '/rss') {
+      url.pathname = '/rss.xml'
+      req = new Request(url, req)
+    }
     if (url.pathname === '/sw.js') {
       return new Response(UNREGISTER_SW, {
         headers: { 'content-type': 'text/javascript; charset=utf-8', 'cache-control': 'no-store' },
