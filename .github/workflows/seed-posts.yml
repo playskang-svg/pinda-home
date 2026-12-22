@@ -20,6 +20,6 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          PAYLOAD_SECRET: ${{ secrets.PAYLOAD_SECRET }}
+          PAYLOAD_SECRET: ${{ secrets.PAYLOAD_SECRET || 'seed-only-dummy-secret' }}
           SEED_SLUGS: ${{ inputs.slugs }}
         run: NODE_ENV=production pnpm payload run scripts/seed.ts
