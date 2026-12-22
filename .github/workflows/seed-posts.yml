@@ -1,0 +1,25 @@
+name: Seed posts
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: 'Comma separated post slugs'
+        required: true
+permissions: { contents: read }
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: corepack enable && corepack prepare pnpm@12.5.1 --activate
+      - run: pnpm install --frozen-lockfile
+      - name: Seed posts to D1
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PAYLOAD_SECRET: ${{ secrets.PAYLOAD_SECRET }}
+          SEED_SLUGS: ${{ inputs.slugs }}
+        run: NODE_ENV=production pnpm payload run scripts/seed.ts
